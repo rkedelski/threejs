@@ -22,9 +22,9 @@
   "homepage": "https://github.com/rkedelski/threejs#readme",
   "devDependencies": {
     "@types/dat.gui": "^0.7.13",
-    "@types/three": "^0.153.0",
+    "@types/three": "^0.182.0",
     "dat.gui": "^0.7.9",
-    "three": "^0.181.2",
+    "three": "^0.182.0",
     "ts-loader": "^9.4.4",
     "webpack": "^5.103.0",
     "webpack-cli": "^5.1.4",
